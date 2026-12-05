@@ -1,0 +1,15 @@
+# OpenTofu: local working dirs (provider binaries, module cache)
+.terraform/
+
+# OpenTofu: state, holds secrets and describes this host only
+*.tfstate
+*.tfstate.*
+
+# OpenTofu: crash logs
+crash.log
+crash.*.log
+
+# VM images, if you ever download them into the repo
+*.qcow2
+*.img
+*.iso
